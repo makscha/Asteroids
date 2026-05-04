@@ -11,3 +11,5 @@ wheels/
 game_state.jsonl
 game_events.jsonl git
 game_events.jsonl git git add .gitignore git commit -m ignore game_events
+game_state.jsonl
+game_events.jsonl
